@@ -20,7 +20,7 @@ public class WizardryRequire
     // Define mod id in a common place for everything to reference
     public static final String MODID = "wizardry_require";
     // Directly reference a slf4j logger
-    private static final Logger LOGGER = LogUtils.getLogger();
+    public static final Logger LOGGER = LogUtils.getLogger();
 
     public WizardryRequire(FMLJavaModLoadingContext context)
     {
